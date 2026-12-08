@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment files and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+
+# Build files
+dist/
+build/
+**/dist/
+**/build/
+
+# Logs and cache
+*.log
+.vite/
+coverage/
+.cache/
+
+# Windows and system files
+Thumbs.db
+desktop.ini
+.DS_Store

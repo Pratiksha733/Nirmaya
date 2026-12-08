@@ -1,0 +1,76 @@
+/* ==========================================================================
+   Niramaya Design System — Global CSS Variables
+   Palette: Forest Green, Sage Green, Warm Beige, Terracotta, White, Charcoal
+   ========================================================================== */
+
+:root {
+  /* Brand Colors (Exact Palette) */
+  --color-forest: #176b52;
+  --color-forest-dark: #11533f;
+  --color-sage: #e8f0e7;
+  --color-sage-strong: #d3e2d1;
+  --color-beige: #f4e5d5;
+  --color-beige-light: #faf4ec;
+  --color-terracotta: #c76b4a;
+  --color-terracotta-soft: #f7e6df;
+  --color-white: #ffffff;
+  --color-charcoal: #26332d;
+  --color-charcoal-muted: #4f5f58;
+
+  /* Semantic Surface & Text Tokens */
+  --bg-page: var(--color-beige);
+  --bg-soft: var(--color-sage);
+  --bg-surface: var(--color-white);
+  --bg-footer: var(--color-charcoal);
+
+  --text-primary: var(--color-charcoal);
+  --text-secondary: var(--color-charcoal-muted);
+  --text-on-forest: var(--color-white);
+  --text-on-charcoal: var(--color-sage);
+
+  --border-subtle: #dcd3c7;
+  --border-sage: #c5d6c3;
+  --border-forest: rgba(23, 107, 82, 0.35);
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.35rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.25rem;
+  --text-4xl: 2.85rem;
+
+  /* Consistent Spacing Scale */
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-5: 1.25rem;  /* 20px */
+  --space-6: 1.5rem;   /* 24px */
+  --space-8: 2rem;     /* 32px */
+  --space-10: 2.5rem;  /* 40px */
+  --space-12: 3rem;    /* 48px */
+  --space-16: 4rem;    /* 64px */
+
+  /* Consistent Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-pill: 9999px;
+
+  /* Elevation Shadows (Charcoal-based, zero blue) */
+  --shadow-sm: 0 2px 8px rgba(38, 51, 45, 0.06);
+  --shadow-md: 0 10px 26px rgba(38, 51, 45, 0.09);
+  --shadow-lg: 0 18px 40px rgba(38, 51, 45, 0.12);
+
+  /* Layout & Transitions */
+  --container-max: 1140px;
+  --navbar-height: 74px;
+  --transition-fast: 0.18s ease;
+}

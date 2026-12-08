@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" fill="none">
+  <rect width="520" height="380" rx="24" fill="#E8F0E7" />
+  <circle cx="436" cy="70" r="46" fill="#F4E5D5" />
+  <circle cx="84" cy="312" r="52" fill="#F4E5D5" />
+
+  <!-- Clinic Building Card -->
+  <rect x="64" y="64" width="392" height="252" rx="20" fill="#FFFFFF" stroke="#D5E2D3" stroke-width="2" />
+  <rect x="92" y="92" width="144" height="196" rx="14" fill="#E8F0E7" stroke="#D5E2D3" stroke-width="1.5" />
+
+  <!-- Medical Cross Header -->
+  <rect x="140" y="114" width="48" height="48" rx="12" fill="#176B52" />
+  <path d="M164 126V150M152 138H176" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Clinic Summary Lines -->
+  <rect x="116" y="182" width="96" height="10" rx="5" fill="#176B52" opacity="0.25" />
+  <rect x="128" y="202" width="72" height="8" rx="4" fill="#26332D" opacity="0.35" />
+  <rect x="112" y="230" width="104" height="36" rx="8" fill="#F4E5D5" />
+  <text x="164" y="253" text-anchor="middle" fill="#26332D" font-family="system-ui, sans-serif" font-size="13" font-weight="700">Open Today</text>
+
+  <!-- Appointment Schedule Preview -->
+  <rect x="260" y="92" width="168" height="54" rx="12" fill="#E8F0E7" stroke="#176B52" stroke-opacity="0.22" stroke-width="1.5" />
+  <circle cx="288" cy="119" r="14" fill="#176B52" />
+  <path d="M282 119L286 123L294 115" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="312" y="109" width="92" height="9" rx="4.5" fill="#26332D" opacity="0.8" />
+  <rect x="312" y="125" width="64" height="7" rx="3.5" fill="#26332D" opacity="0.45" />
+
+  <rect x="260" y="162" width="168" height="54" rx="12" fill="#F4E5D5" stroke="#C76B4A" stroke-opacity="0.3" stroke-width="1.5" />
+  <circle cx="288" cy="189" r="14" fill="#C76B4A" opacity="0.2" />
+  <circle cx="288" cy="189" r="6" fill="#C76B4A" />
+  <rect x="312" y="179" width="84" height="9" rx="4.5" fill="#26332D" opacity="0.75" />
+  <rect x="312" y="195" width="72" height="7" rx="3.5" fill="#26332D" opacity="0.45" />
+
+  <rect x="260" y="232" width="168" height="56" rx="12" fill="#176B52" />
+  <text x="344" y="265" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Instant Slot Booking</text>
+</svg>

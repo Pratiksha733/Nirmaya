@@ -1,0 +1,25 @@
+{
+  "name": "niramaya-saarthi-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Niramaya Saarthi clinic appointment booking application",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "create-platform-admin": "node scripts/createPlatformAdmin.js",
+    "migrate-appointment-index": "node scripts/migrateAppointmentHospitalIndex.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^8.7.5",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.9.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
